@@ -1627,6 +1627,13 @@ Software Documentation and Project Management
 
    Ruta de referencia: https://github.com/
 
+Software Deployment
+
+1. GitHub Pages: GitHub Pages es un servicio de alojamiento web que permite a los usuarios crear y publicar sitios web estáticos directamente desde sus repositorios de GitHub. Es especialmente útil para proyectos personales, portafolios, documentación de proyectos o blogs.
+
+   Ruta de referencia: https://pages.github.com/
+   <br>
+
 ### 5.1.2. Source Code Management
 
 El proyecto seguirá las convenciones del flujo de trabajo establecido por el modelo GitFlow para el control de versiones, empleando GitHub como plataforma y sistema de control de versiones. A continuación, se describirá la implementación de GitFlow como un flujo de trabajo para el control de versiones, junto con el enlace del Landing Page.
