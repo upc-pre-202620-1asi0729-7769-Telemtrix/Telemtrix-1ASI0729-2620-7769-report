@@ -2188,20 +2188,80 @@ Durante esta iteración se implementaron servicios correspondientes a Fleet Mana
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
-Web Application
-→ HTTP Request
-→ REST Controller
-→ Command / Query
-→ Application Service
-→ Repository
-→ Spring Data JPA / Hibernate
-→ Database (MySQL / H2)
+En Sprint 3 se implemento la primera version del RESTful API de Motus con Spring Boot. Los servicios fueron documentados con SpringDoc OpenAPI (Swagger UI), disponible de forma local en `http://localhost:8080/swagger-ui/index.html`.
 
+Repositorio del backend (Sprint 3): https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/Telemtrix-1ASI0729-2620-7769-backend
+
+**Flujo de una peticion en el backend:**
+
+```
+Web Application
+-> HTTP Request
+-> REST Controller
+-> Command / Query
+-> Application Service
+-> Repository
+-> Spring Data JPA / Hibernate
+-> Database (H2 en memoria durante el desarrollo)
+```
+
+**Estructura de cada bounded context:**
+
+```
 BoundedContext
-├── Application
-├── Domain
-├── Infrastructure
-└── Interfaces
+├── application
+├── domain
+├── infrastructure
+└── interfaces
+```
+
+**Endpoints implementados en Sprint 3:**
+
+| Bounded Context | Verbo | Endpoint | Descripcion | Parametros / Body | Respuesta |
+|---|---|---|---|---|---|
+| Fleet Management | POST | `/api/v1/vehicles` | Registra un vehiculo | Body: `plateNumber`, `brand`, `model`, `year`, `currentMileage`, `lastMaintenanceDate` | 201 Created con el vehiculo |
+| Fleet Management | GET | `/api/v1/vehicles` | Lista los vehiculos de la flota | - | 200 OK con la lista |
+| Fleet Management | POST | `/api/v1/vehicles/{plateNumber}/maintenance` | Envia un vehiculo a mantenimiento | Path: `plateNumber` | 200 OK con el vehiculo actualizado |
+| Inspection Management | POST | `/api/v1/inspections` | Registra una inspeccion preoperacional | Body: `vehiclePlate`, `inspectorName`, `findings`, `inspectionDate`, `passed` | 201 Created con la inspeccion |
+| Inspection Management | GET | `/api/v1/inspections` | Lista las inspecciones | - | 200 OK con la lista |
+| Incident Management | POST | `/api/v1/incidents` | Reporta una incidencia | Body: `vehiclePlate`, `description`, `severity`, `reportedAt` | 201 Created con la incidencia |
+| Incident Management | GET | `/api/v1/incidents` | Lista las incidencias | - | 200 OK con la lista |
+| Incident Management | PATCH | `/api/v1/incidents/{id}/resolve` | Marca una incidencia como resuelta | Path: `id` | 200 OK con la incidencia / 404 si no existe |
+| Maintenance Management | POST | `/api/v1/maintenance-orders` | Crea una orden de mantenimiento | Body: `vehiclePlate`, `description`, `scheduledDate` | 201 Created con la orden |
+| Maintenance Management | GET | `/api/v1/maintenance-orders/vehicles/{plateNumber}` | Lista las ordenes de un vehiculo | Path: `plateNumber` | 200 OK con la lista |
+| Maintenance Management | POST | `/api/v1/maintenance-orders/{orderCode}/start` | Inicia una orden de mantenimiento | Path: `orderCode` | 200 OK con la orden |
+| Maintenance Management | POST | `/api/v1/maintenance-orders/{orderCode}/complete` | Completa una orden de mantenimiento | Path: `orderCode` | 200 OK con la orden |
+| Vehicle Operations | POST | `/api/v1/telemetry` | Registra una lectura de telemetria | Body: `vehiclePlate`, `engineTemperature`, `recordedAt` | 201 Created con el registro |
+| Vehicle Operations | GET | `/api/v1/telemetry/vehicles/{plateNumber}` | Historial de telemetria de un vehiculo | Path: `plateNumber` | 200 OK con la lista |
+| Profiles | GET | `/api/v1/profiles` | Lista los perfiles | - | 200 OK con la lista |
+| Profiles | GET | `/api/v1/profiles/{profileId}` | Obtiene un perfil | Path: `profileId` | 200 OK con el perfil |
+
+**Ejemplo de peticion (registrar vehiculo):**
+
+```json
+{
+  "plateNumber": "ABC-123",
+  "brand": "Toyota",
+  "model": "Hiace",
+  "year": 2020,
+  "currentMileage": 45000,
+  "lastMaintenanceDate": "2026-10-15"
+}
+```
+
+**Ejemplo de respuesta de error (formato comun de errores):**
+
+```json
+{
+  "timestamp": "2026-11-16T15:30:00Z",
+  "status": 404,
+  "code": "NOT_FOUND",
+  "message": "Incident not found",
+  "details": {}
+}
+```
+
+En este sprint se configuro la seguridad con JWT para proteger los endpoints; sin embargo, el endpoint de autenticacion para obtener el token quedo pendiente y fue incorporado en Sprint 4.
 
 ---
 
