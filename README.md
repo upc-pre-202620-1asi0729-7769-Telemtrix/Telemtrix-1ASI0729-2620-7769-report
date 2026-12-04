@@ -2288,6 +2288,48 @@ Durante Sprint 3, los integrantes de Telemtrix trabajaron colaborativamente en l
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
+En Sprint 4 la Web Application se integro con el RESTful API, reemplazando el Mock API utilizado en sprints anteriores. A continuacion se muestran las principales vistas de la aplicacion en ejecucion, consumiendo los servicios reales del backend.
+
+**Inicio de sesion:**
+
+![Inicio de sesion](images/chapter05/sprint4-exec-login.png)
+
+**Dashboard del jefe de flota:**
+
+![Dashboard](images/chapter05/sprint4-exec-dashboard.png)
+
+**Gestion de vehiculos:**
+
+![Lista de vehiculos](images/chapter05/sprint4-exec-vehicles.png)
+
+![Registro de vehiculo](images/chapter05/sprint4-exec-vehicle-form.png)
+
+**Inspeccion preoperacional con checklist:**
+
+![Inspeccion](images/chapter05/sprint4-exec-inspection.png)
+
+**Incidencias y su estado de atencion:**
+
+![Incidencias](images/chapter05/sprint4-exec-incidents.png)
+
+**Tablero de mantenimiento:**
+
+![Mantenimiento](images/chapter05/sprint4-exec-maintenance.png)
+
+**Telemetria del vehiculo:**
+
+![Telemetria](images/chapter05/sprint4-exec-telemetry.png)
+
+**Vista del conductor (permisos restringidos):**
+
+![Vista del conductor](images/chapter05/sprint4-exec-driver.png)
+
+**Internacionalizacion (ingles):**
+
+![Aplicacion en ingles](images/chapter05/sprint4-exec-english.png)
+
+<!-- Pendiente: reemplazar por capturas de la version desplegada. -->
+
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -2410,6 +2452,101 @@ Al observar indicadores como gasto o rendimiento de combustible, ¿te resulta cl
 ¿Qué funcionalidad o aspecto de la plataforma mejorarías para facilitar su uso durante las actividades diarias de gestión de una flota?
 
 
+### 5.3.2. Registro de Entrevistas
+
+Las entrevistas de validacion se realizaron siguiendo la guia de la seccion 5.3.1. En cada sesion, el entrevistado realizo tareas en la Web Application de Motus conectada al RESTful API, y luego respondio preguntas sobre su experiencia.
+
+#### Entrevista 1
+
+| Campo | Detalle |
+|---|---|
+| **Entrevistado** | [Nombre completo] |
+| **Edad** | [edad] |
+| **Distrito** | [distrito] |
+| **Ocupacion** | [a que se dedica] |
+| **Segmento** | [Jefe de flota / Conductor] |
+| **Fecha** | [dd/mm/2026] |
+| **Entrevistador** | Valeria Ysidro Llashag |
+| **Duracion** | [mm:ss] |
+| **Enlace** | [link de YouTube] |
+
+![Entrevista 1](images/chapter05/entrevista-validacion-1.png)
+
+**Tareas realizadas:**
+
+| Tarea | Resultado | Observacion |
+|---|---|---|
+| Iniciar sesion como jefe de flota | [Completada / Con dificultad / No completada] | [que paso] |
+| Registrar un vehiculo | [ ] | [ ] |
+| Crear y avanzar una orden de mantenimiento | [ ] | [ ] |
+| Reportar una incidencia como conductor | [ ] | [ ] |
+
+**Resumen de la entrevista:**
+
+[Aqui va el resumen. Si me pasas tus notas, te lo redacto.]
+
+**Hallazgos principales:**
+
+- [hallazgo 1]
+- [hallazgo 2]
+- [hallazgo 3]
+### 5.3.3. Evaluaciones segun heuristicas
+
+**UX Heuristics & Principles Evaluation**
+**Usability – Inclusive Design – Information Architecture**
+
+| Campo | Detalle |
+|---|---|
+| **Carrera** | Ingenieria de Software |
+| **Curso** | Desarrollo de Aplicaciones Open Source |
+| **Seccion** | 7769 |
+| **Profesor** | Hugo Allan Mori Paiva |
+| **Auditor** | Telemtrix |
+| **Cliente(s)** | <!-- nombres de las personas que participan en la sesion --> |
+
+**Site o App a evaluar:** Motus Web Application
+
+**Tareas a evaluar:**
+
+El alcance de esta evaluacion incluye la revision de la usabilidad de las siguientes tareas:
+
+1. Inicio de sesion como jefe de flota y como conductor.
+2. Registro y edicion de un vehiculo.
+3. Cambio de estado de un vehiculo.
+4. Registro de una inspeccion preoperacional con su checklist.
+5. Reporte de una incidencia por parte del conductor.
+6. Atencion de una incidencia: asignacion de orden de mantenimiento y resolucion.
+7. Programacion de una orden de mantenimiento y avance de su estado.
+8. Consulta de la telemetria de un vehiculo.
+9. Registro de un nuevo usuario (conductor o jefe de flota).
+10. Cambio de idioma de la aplicacion (espanol / ingles).
+
+No estan incluidas en esta version de la evaluacion las siguientes tareas:
+
+1. Alertas automaticas de mantenimiento por kilometraje.
+2. Carga de evidencia fotografica en inspecciones e incidencias.
+3. Suscripcion y pago del servicio.
+4. Registro de consumo de combustible.
+
+**Escala de severidad:**
+
+| Nivel | Descripcion |
+|---|---|
+| 1 | Problema superficial: puede ser facilmente superado por el usuario o ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| 2 | Problema menor: puede ocurrir un poco mas frecuentemente o es un poco mas dificil de superar para el usuario. Se le deberia asignar una prioridad baja de cara al siguiente release. |
+| 3 | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlo. Es importante que sea corregido y se le debe asignar una prioridad alta. |
+| 4 | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+
+**Tabla resumen:**
+
+| # | Problema | Escala de severidad | Heuristica / Principio violado(a) |
+|---|---|---|---|
+| 1 | <!-- problema --> | <!-- 1 a 4 --> | <!-- heuristica --> |
+
+**Descripcion de problemas:**
+
+<!-- Por cada problema: titulo, severidad, heuristica violada, descripcion, captura (images/chapter05/heuristica-problema-1.png) y recomendacion. -->
+
 ## 5.4. Video About-the-Product.
 
 <p align="center">
@@ -2481,5 +2618,6 @@ En Sprint 4 se reconstruyo el RESTful API de Motus aplicando Domain-Driven Desig
 - Despliegue del Frontend Web Application en GitHub Pages: https://upc-pre-202620-1asi0729-7769-telemtrix.github.io/Telemtrix-FrontEnd/
 - Link del Figma MockUp: https://www.figma.com/design/TslvLgCKKlpcxui3YkztKh/MockUps--Motus?node-id=0-1&t=Wa6m0Ri9nFV5BK9n-1
 - Link del Figma WireFrames: https://www.figma.com/design/d7ZBQLVuOW0bolEI9JEaG3/Wireframe---Motus?node-id=0-1&t=wOngJ3zArkuQ0l82-1
+
 
 
