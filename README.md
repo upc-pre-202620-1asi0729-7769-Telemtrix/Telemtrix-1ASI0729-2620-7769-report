@@ -1708,16 +1708,44 @@ Para asegurar que el código en Angular sea claro y eficiente, se recomiendan la
 
 Referencia: [Angular Guide](https://angular.dev/overview)
 
-#### Java (Domain-Driven Design)
+#### Java (Spring Boot y Domain-Driven Design)
 
-Para asegurar que el código en Java siga los principios de Domain-Driven Design (DDD), se recomiendan las siguientes prácticas:
+El RESTful API se desarrolla en Java con Spring Boot, aplicando Domain-Driven Design (DDD), arquitectura en capas y Command Query Responsibility Segregation (CQRS). Se siguen las siguientes convenciones:
 
-1. Utilizar nombres de dominio significativos: Los nombres de las clases, métodos y variables deben reflejar el lenguaje del dominio.
-2. Mantener la lógica de negocio en el dominio: La lógica de negocio debe residir en el modelo de dominio y no en la infraestructura o en la interfaz de usuario.
-3. Usar agregados para gestionar la consistencia: Los agregados son entidades que se agrupan para garantizar la consistencia de los cambios en el modelo.
-4. Implementar repositorios para el acceso a datos: Los repositorios son responsables de la persistencia y recuperación de los agregados.
-5. Aplicar patrones de diseño adecuados: Utilizar patrones de diseño como CQRS, Event Sourcing y DDD para estructurar el código de manera efectiva.
-   Referencia: [Domain-Driven Design](https://www.domainlanguage.com/ddd/reference/)
+1. Idioma: Todo el codigo fuente (paquetes, clases, metodos, variables, endpoints y mensajes de la API) se escribe en ingles.
+2. Paquetes por bounded context: Cada bounded context tiene su propio paquete dentro de `com.acme.motus`: `iam`, `fleetmanagement`, `inspectionmanagement`, `incidentmanagement`, `maintenancemanagement`, `vehicleoperations` y `shared`.
+3. Capas dentro de cada bounded context:
+  - `domain`: agregados (`aggregates`), value objects (`valueobjects`), commands, queries, eventos de dominio (`events`) e interfaces de repositorio (`repositories`). No contiene anotaciones de persistencia.
+  - `application`: servicios de comandos y consultas (`commandservices`, `queryservices`), sus implementaciones en `internal`, manejadores de eventos (`eventhandlers`) y fachadas de comunicacion entre contextos (`acl`).
+  - `infrastructure`: entidades JPA (`entities`), repositorios de Spring Data (`repositories`), adaptadores que implementan los repositorios del dominio (`adapters`) y conversores entre dominio y persistencia (`assemblers`).
+  - `interfaces`: controladores REST (`rest`), recursos de entrada y salida (`rest/resources`) y conversores entre recursos, comandos y entidades (`rest/transform`).
+4. Convenciones de nombres:
+
+   | Elemento | Convencion | Ejemplo |
+      |---|---|---|
+   | Paquetes | minusculas, sin guiones | `fleetmanagement` |
+   | Clases e interfaces | PascalCase | `Vehicle`, `VehicleRepository` |
+   | Metodos y variables | camelCase | `changeStatus`, `vehicleId` |
+   | Constantes | UPPER_SNAKE_CASE | `MAX_FUEL_LEVEL` |
+   | Commands | verbo + agregado + `Command` | `CreateVehicleCommand` |
+   | Queries | `Get` + criterio + `Query` | `GetVehicleByIdQuery` |
+   | Servicios | agregado + `CommandService` / `QueryService` | `VehicleCommandService` |
+   | Implementaciones | nombre del servicio + `Impl` | `VehicleCommandServiceImpl` |
+   | Entidades JPA | agregado + `PersistenceEntity` | `VehiclePersistenceEntity` |
+   | Resources | accion + agregado + `Resource` | `CreateVehicleResource` |
+   | Controladores | agregado en plural + `Controller` | `VehiclesController` |
+   | Endpoints REST | sustantivos en plural, en kebab-case, con version | `/api/v1/maintenance-orders` |
+
+5. Commands, queries y resources se implementan como `record` de Java, inmutables y con validaciones en su constructor.
+6. La logica de negocio reside en el dominio (agregados y value objects) y en los servicios de aplicacion. Los controladores solo reciben la peticion, la convierten en un command o query y devuelven la respuesta.
+7. Los errores de negocio se devuelven con el tipo `Result` y se transforman en respuestas HTTP con el formato estandar Problem Details (RFC 9457).
+8. Los mensajes de respuesta se internacionalizan en ingles y espanol mediante archivos `messages.properties`.
+9. Formato del codigo: codificacion UTF-8, indentacion de 4 espacios y finales de linea LF, definidos en el archivo `.editorconfig` del proyecto.
+
+Referencias:
+- [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
+- [Domain-Driven Design Reference](https://www.domainlanguage.com/ddd/reference/)
+- [Spring Boot Reference Documentation](https://docs.spring.io/spring-boot/index.html)
 
 ### 5.1.4. Software Deployment Configuration
 
