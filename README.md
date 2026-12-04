@@ -2432,14 +2432,25 @@ En Sprint 3, estas User Stories son retomadas con un alcance técnico diferente.
 
 
 # Bibliografía
-- Evans, E. (2004). Domain-driven design: Tackling complexity in the heart of software. Addison-Wesley. https://domainlanguage.com/ddd/
-- Vernon, V. (2013). Implementing domain-driven design. Addison-Wesley. https://www.oreilly.com/library/view/implementing-domain-driven/9780133039900/
 - Brown, S. (2020). The C4 model for visualising software architecture. https://c4model.com
 - Conventional Commits. (s. f.). Conventional Commits 1.0.0. https://www.conventionalcommits.org/en/v1.0.0/
 - Driessen, V. (2010). A successful Git branching model. https://nvie.com/posts/a-successful-git-branching-model/
+- Evans, E. (2004). Domain-driven design: Tackling complexity in the heart of software. Addison-Wesley. https://domainlanguage.com/ddd/
+- Fowler, M. (2011). CQRS. https://martinfowler.com/bliki/CQRS.html
 - Google. (s. f.). Angular. https://angular.dev/
+- Google. (s. f.). Angular Material. https://material.angular.dev/
 - Google. (s. f.). Google HTML/CSS style guide. https://google.github.io/styleguide/htmlcssguide.html
+- Google. (s. f.). Google Java style guide. https://google.github.io/styleguide/javaguide.html
+- Jones, M., Bradley, J. y Sakimura, N. (2015). JSON Web Token (JWT) (RFC 7519). Internet Engineering Task Force. https://datatracker.ietf.org/doc/html/rfc7519
+- Microsoft. (s. f.). TypeScript documentation. https://www.typescriptlang.org/docs/
+- Nottingham, M., Wilde, E. y Dalal, S. (2023). Problem details for HTTP APIs (RFC 9457). Internet Engineering Task Force. https://datatracker.ietf.org/doc/html/rfc9457
+- Oracle. (s. f.). MySQL 8.0 reference manual. https://dev.mysql.com/doc/refman/8.0/en/
 - Preston-Werner, T. (s. f.). Semantic Versioning 2.0.0. https://semver.org/
+- SpringDoc. (s. f.). SpringDoc OpenAPI documentation. https://springdoc.org/
+- VMware. (s. f.). Spring Boot reference documentation. https://docs.spring.io/spring-boot/index.html
+- VMware. (s. f.). Spring Data JPA reference documentation. https://docs.spring.io/spring-data/jpa/reference/
+- VMware. (s. f.). Spring Security reference documentation. https://docs.spring.io/spring-security/reference/
+- Vernon, V. (2013). Implementing domain-driven design. Addison-Wesley. https://www.oreilly.com/library/view/implementing-domain-driven/9780133039900/
 
 # Anexos
 
