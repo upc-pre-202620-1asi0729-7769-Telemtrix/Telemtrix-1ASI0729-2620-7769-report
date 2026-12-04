@@ -2266,6 +2266,13 @@ En este sprint se configuro la seguridad con JWT para proteger los endpoints; si
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
+Durante Sprint 3 los servicios backend fueron desarrollados y probados en el entorno local de los integrantes, utilizando una base de datos H2 en memoria y la documentacion de Swagger UI para verificar los endpoints. En este sprint los Web Services no fueron desplegados en un entorno productivo, por lo que el despliegue del RESTful API, junto con su base de datos MySQL, se planifico para Sprint 4.
+
+Durante este sprint se mantuvieron desplegados en GitHub Pages el Landing Page y la Web Application publicados en Sprint 2:
+
+- Landing Page: https://upc-pre-202620-1asi0729-7769-telemtrix.github.io/telemtrix-landing-page/
+- Web Application: https://upc-pre-202620-1asi0729-7769-telemtrix.github.io/Telemtrix-FrontEnd/
+
 ---
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
