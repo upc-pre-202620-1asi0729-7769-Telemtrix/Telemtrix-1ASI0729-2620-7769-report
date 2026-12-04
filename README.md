@@ -2460,15 +2460,14 @@ Las entrevistas de validacion se realizaron siguiendo la guia de la seccion 5.3.
 
 | Campo | Detalle |
 |---|---|
-| **Entrevistado** | [Nombre completo] |
-| **Edad** | [edad] |
-| **Distrito** | [distrito] |
-| **Ocupacion** | [a que se dedica] |
-| **Segmento** | [Jefe de flota / Conductor] |
-| **Fecha** | [dd/mm/2026] |
+| **Entrevistado** | Eduardo Osorios |
+| **Edad** | 30 |
+| **Distrito** | San Miguel |
+| **Ocupacion** | Jefe de flota |
+| **Segmento** | Jefe de flota |
+| **Fecha** | 04/12/2026 |
 | **Entrevistador** | Valeria Ysidro Llashag |
-| **Duracion** | [mm:ss] |
-| **Enlace** | [link de YouTube] |
+| **Enlace** | https://youtu.be/B47PPDTKdig |
 
 ![Entrevista 1](images/chapter05/entrevista-validacion-1.png)
 
@@ -2476,20 +2475,35 @@ Las entrevistas de validacion se realizaron siguiendo la guia de la seccion 5.3.
 
 | Tarea | Resultado | Observacion |
 |---|---|---|
-| Iniciar sesion como jefe de flota | [Completada / Con dificultad / No completada] | [que paso] |
-| Registrar un vehiculo | [ ] | [ ] |
-| Crear y avanzar una orden de mantenimiento | [ ] | [ ] |
-| Reportar una incidencia como conductor | [ ] | [ ] |
+| Iniciar sesion como jefe de flota | Completada | Accedio sin dificultades. |
+| Registrar un vehiculo | Completada | Considero clara y suficiente la informacion del vehiculo (placa, marca, modelo, estado). |
+| Crear y avanzar una orden de mantenimiento | Completada | Destaco que el estado del vehiculo se actualice automaticamente al avanzar la orden. |
+| Reportar una incidencia como conductor | Completada | Considero sencillo el proceso y util la clasificacion por severidad. |
 
 **Resumen de la entrevista:**
 
-[Aqui va el resumen. Si me pasas tus notas, te lo redacto.]
+Durante la entrevista se buscó evaluar la experiencia del usuario con Motus desde su rol como jefe de flota, considerando la facilidad de uso, la comprensión de las funcionalidades y su utilidad para la gestión del mantenimiento vehicular.
+
+El entrevistado manifestó que la aplicación cuenta con una interfaz organizada e intuitiva, que permite acceder fácilmente a las diferentes secciones. Asimismo, consideró que la información de los vehículos es clara y suficiente para supervisar la flota e identificar rápidamente qué unidades se encuentran disponibles, en mantenimiento o fuera de servicio, facilitando la planificación de las operaciones diarias.
+
+Respecto a la gestión de incidencias, consideró que el proceso es sencillo y que la clasificación por severidad permite priorizar los problemas reportados por los conductores. Sin embargo, sugirió incorporar fotografías como evidencia para evaluar mejor las fallas antes de generar una orden de mantenimiento.
+
+En cuanto a las órdenes de mantenimiento, indicó que los estados de pendiente, en progreso y completado permiten realizar un seguimiento adecuado de los trabajos programados. También destacó la utilidad de la actualización automática del estado de los vehículos.
+
+Sobre la telemetría, señaló que conocer la velocidad, el nivel de combustible, la ubicación y la temperatura del motor facilitaría la supervisión de los vehículos durante las rutas y permitiría detectar posibles problemas de manera anticipada.
+
+Aunque no identificó mayores dificultades durante la navegación, sugirió incorporar filtros para localizar vehículos e incidencias con mayor rapidez, notificaciones sobre próximos mantenimientos y reportes descargables del historial de mantenimiento.
+
+En general, el entrevistado mostró una percepción favorable de Motus, considerando que la aplicación podría contribuir a mejorar el control de la flota, reducir los tiempos de inactividad de los vehículos y disminuir los costos asociados al mantenimiento correctivo.
 
 **Hallazgos principales:**
 
-- [hallazgo 1]
-- [hallazgo 2]
-- [hallazgo 3]
+- La interfaz fue percibida como organizada e intuitiva; el entrevistado completó las tareas sin dificultades relevantes.
+- Los estados de los vehículos y de las órdenes de mantenimiento son comprensibles y permiten planificar las operaciones diarias.
+- La actualización automática del estado del vehículo al avanzar una orden de mantenimiento fue valorada como una funcionalidad útil.
+- La clasificación de incidencias por severidad ayuda a priorizar los problemas reportados por los conductores.
+- Oportunidades de mejora: adjuntar fotografías como evidencia en las incidencias, contar con filtros y búsqueda más rápidos, recibir notificaciones de próximos mantenimientos y descargar reportes del historial de mantenimiento.
+- Las sugerencias del entrevistado coinciden con las funcionalidades planteadas en las hipótesis del proceso Lean UX (evidencia fotográfica y alertas de mantenimiento preventivo), lo que respalda su incorporación en el roadmap del producto.
 ### 5.3.3. Evaluaciones segun heuristicas
 
 **UX Heuristics & Principles Evaluation**
@@ -2502,7 +2516,7 @@ Las entrevistas de validacion se realizaron siguiendo la guia de la seccion 5.3.
 | **Seccion** | 7769 |
 | **Profesor** | Hugo Allan Mori Paiva |
 | **Auditor** | Telemtrix |
-| **Cliente(s)** | <!-- nombres de las personas que participan en la sesion --> |
+| **Cliente(s)** | Eduardo Osorio |
 
 **Site o App a evaluar:** Motus Web Application
 
@@ -2511,15 +2525,10 @@ Las entrevistas de validacion se realizaron siguiendo la guia de la seccion 5.3.
 El alcance de esta evaluacion incluye la revision de la usabilidad de las siguientes tareas:
 
 1. Inicio de sesion como jefe de flota y como conductor.
-2. Registro y edicion de un vehiculo.
-3. Cambio de estado de un vehiculo.
-4. Registro de una inspeccion preoperacional con su checklist.
-5. Reporte de una incidencia por parte del conductor.
-6. Atencion de una incidencia: asignacion de orden de mantenimiento y resolucion.
-7. Programacion de una orden de mantenimiento y avance de su estado.
-8. Consulta de la telemetria de un vehiculo.
-9. Registro de un nuevo usuario (conductor o jefe de flota).
-10. Cambio de idioma de la aplicacion (espanol / ingles).
+2. Registro de un vehiculo.
+3. Programacion de una orden de mantenimiento y avance de su estado.
+4. Reporte de una incidencia por parte del conductor.
+5. Consulta de la telemetria de un vehiculo.
 
 No estan incluidas en esta version de la evaluacion las siguientes tareas:
 
@@ -2541,12 +2550,68 @@ No estan incluidas en esta version de la evaluacion las siguientes tareas:
 
 | # | Problema | Escala de severidad | Heuristica / Principio violado(a) |
 |---|---|---|---|
-| 1 | <!-- problema --> | <!-- 1 a 4 --> | <!-- heuristica --> |
+| 1 | No existe una busqueda por placa ni filtros suficientes para localizar vehiculos e incidencias rapidamente | 2 | Information Architecture: Is it findable? |
+| 2 | No se notifica al jefe de flota sobre los proximos mantenimientos | 2 | Usability: Visibilidad del estado del sistema |
+| 3 | No es posible adjuntar fotografias como evidencia al reportar una incidencia | 2 | Usability: Ayudar a reconocer, diagnosticar y recuperarse de errores |
+| 4 | No es posible descargar reportes del historial de mantenimiento | 1 | Usability: Flexibilidad y eficiencia de uso |
 
 **Descripcion de problemas:**
 
-<!-- Por cada problema: titulo, severidad, heuristica violada, descripcion, captura (images/chapter05/heuristica-problema-1.png) y recomendacion. -->
+#### Problema #1: No existe una busqueda por placa ni filtros suficientes
 
+**Severidad:** 2
+
+**Heuristica violada:** Information Architecture - Is it findable?
+
+**Problema:**
+Para ubicar un vehiculo o una incidencia especifica, el jefe de flota debe recorrer la lista completa. A medida que la flota crece, esta tarea toma mas tiempo. El entrevistado sugirio incorporar filtros para localizar vehiculos e incidencias con mayor rapidez.
+
+![Problema 1](images/chapter05/sprint4-exec-vehicles.png)
+
+**Recomendacion:**
+Agregar un campo de busqueda por placa y filtros combinables (estado, severidad y vehiculo) en las listas de vehiculos e incidencias.
+
+#### Problema #2: No se notifica sobre los proximos mantenimientos
+
+**Severidad:** 2
+
+**Heuristica violada:** Usability - Visibilidad del estado del sistema
+
+**Problema:**
+Las ordenes de mantenimiento solo pueden consultarse ingresando al tablero. La aplicacion no avisa cuando un mantenimiento esta proximo, por lo que el jefe de flota depende de revisar el tablero constantemente.
+
+![Problema 2](images/chapter05/sprint4-exec-maintenance.png)
+
+**Recomendacion:**
+Mostrar notificaciones y un indicador en el dashboard con los mantenimientos programados para los proximos dias.
+
+#### Problema #3: No es posible adjuntar fotografias a una incidencia
+
+**Severidad:** 2
+
+**Heuristica violada:** Usability - Ayudar a reconocer, diagnosticar y recuperarse de errores
+
+**Problema:**
+Al reportar una incidencia solo se registra una descripcion y la severidad. El entrevistado indico que, sin una fotografia, es dificil evaluar la falla antes de generar una orden de mantenimiento.
+
+![Problema 3](images/chapter05/sprint4-exec-incidents.png)
+
+**Recomendacion:**
+Permitir adjuntar una o mas fotografias al reportar una incidencia y mostrarlas en su detalle.
+
+#### Problema #4: No es posible descargar reportes del historial de mantenimiento
+
+**Severidad:** 1
+
+**Heuristica violada:** Usability - Flexibilidad y eficiencia de uso
+
+**Problema:**
+El historial de mantenimiento solo puede revisarse dentro de la aplicacion. El entrevistado sugirio poder descargarlo como reporte para compartirlo o archivarlo.
+
+![Problema 4](images/chapter05/sprint4-exec-maintenance.png)
+
+**Recomendacion:**
+Agregar la exportacion del historial de mantenimiento por vehiculo en formato PDF o Excel.
 ## 5.4. Video About-the-Product.
 
 <p align="center">
