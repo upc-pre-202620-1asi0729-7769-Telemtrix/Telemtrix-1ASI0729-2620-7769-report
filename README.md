@@ -1556,47 +1556,76 @@ Product UX/UI Design
 
 Software Development
 
-1. IntellijIdea: Entorno de desarrollo integrado elegido por su soporte completo para tecnologías web como TypeScript, HTML, CSS y frameworks como React y Angular. Ofrece refactorización avanzada, depuración, integración con Git y la posibilidad de agregar plugins. Es compatible con varios sistemas operativos, facilitando la colaboración en equipo.
+1. IntelliJ IDEA: Entorno de desarrollo integrado utilizado para construir el backend (Web Services) en Java con Spring Boot. Ofrece soporte para Maven, ejecucion y depuracion de aplicaciones Spring Boot, conexion a bases de datos MySQL e integracion con Git.
 
-   Ruta de referencia: https://www.jetbrains.com/intellijidea/
+   Ruta de referencia: https://www.jetbrains.com/idea/
    <br>
 
-2. HTML5: HyperText Markup Language, o por sus siglas HTML, es un lenguaje de etiquetado para páginas web. Será
-   empleado en el desarrollo del proyecto para la presentación del contenido en la aplicación.
+2. WebStorm: Entorno de desarrollo integrado utilizado para el Landing Page y el Frontend Web Application. Brinda soporte para HTML, CSS, TypeScript y Angular, ademas de integracion con Git y una terminal integrada.
 
-   Ruta de referencia: https://www.w3schools.com/html/html5_syntax.asp  
+   Ruta de referencia: https://www.jetbrains.com/webstorm/
    <br>
 
-3. CSS: Cascading Style Sheets es un lenguaje que maneja el diseño y presentación de las páginas web, el cual va de la mano
-   con HTML.
+3. HTML5: HyperText Markup Language, o por sus siglas HTML, es un lenguaje de etiquetado para paginas web. Es empleado para estructurar el contenido del Landing Page y de las vistas de la aplicacion.
+
+   Ruta de referencia: https://www.w3schools.com/html/html5_syntax.asp
+   <br>
+
+4. CSS: Cascading Style Sheets es el lenguaje que define el diseno y la presentacion de las paginas web, de la mano con HTML.
 
    Ruta de referencia: https://google.github.io/styleguide/htmlcssguide.html
    <br>
+
+5. TypeScript (v6.0): Lenguaje que extiende JavaScript con tipado estatico. Es el lenguaje con el que se desarrolla el Frontend Web Application en Angular.
+
+   Ruta de referencia: https://www.typescriptlang.org/
    <br>
 
-4. JavaScript: Es un lenguaje de programación interpretado y orientado a objetos. Se utilizará para elaborar la interfaz de
-   usuario dentro de la aplicación.
+6. Angular (v22) y Angular Material (v22): Framework para construir aplicaciones web de una sola pagina (SPA). Se utiliza para el Frontend Web Application, junto con Angular Material para los componentes visuales y ngx-translate para la internacionalizacion (espanol e ingles).
 
-   Ruta de referencia: https://developer.mozilla.org/es/docs/Web/JavaScript
-<br>
-5. Git: Una herramienta de control de versiones que facilita el registro y la gestión de las distintas versiones del programa. Su propósito es mantener un historial de cambios y simplificar la corrección de errores. Los integrantes del equipo
-   accederán a través de la línea de comandos en sus sistemas locales.
+   Ruta de referencia: https://angular.dev/
+   <br>
 
-Ruta de referencia: https://git-scm.com/
-<br>
-<br>
-Software Documentation and Project Management 6. Github: Una plataforma en la nube que hospedará los repositorios de código del proyecto. Permitirá la colaboración en
-tiempo real y la revisión de contribuciones de cada miembro del equipo. Los integrantes del equipo podrán acceder a través de sus navegadores web.
+7. Node.js y npm: Entorno de ejecucion y gestor de paquetes necesarios para instalar las dependencias del frontend y ejecutar el servidor de desarrollo de Angular.
 
-Ruta de referencia: https://github.com/
+   Ruta de referencia: https://nodejs.org/
+   <br>
 
-<br>
+8. Java (v27): Lenguaje de programacion orientado a objetos con el que se desarrollan los Web Services del proyecto.
 
-Software Deployment
+   Ruta de referencia: https://dev.java/
+   <br>
 
-1. Github Pages: GitHub Pages es un servicio de alojamiento web que permite a los usuarios crear y publicar sitios web estáticos directamente desde sus repositorios de GitHub. Es especialmente útil para proyectos personales, portafolios, documentación de proyectos o blogs.
+9. Spring Boot (v4.1.2): Framework para construir el RESTful API del proyecto. Se utiliza junto con Spring Data JPA para la persistencia, Spring Security con JWT para la autenticacion y autorizacion, y Bean Validation para validar los datos de entrada.
 
-Ruta de referencia: https://pages.github.com/
+   Ruta de referencia: https://spring.io/projects/spring-boot
+   <br>
+
+10. Maven: Herramienta de gestion y construccion de proyectos Java. Administra las dependencias del backend definidas en el archivo pom.xml.
+
+    Ruta de referencia: https://maven.apache.org/
+    <br>
+
+11. MySQL (v8): Sistema de gestion de base de datos relacional donde se almacena la informacion de la plataforma: usuarios, vehiculos, inspecciones, incidencias, ordenes de mantenimiento y registros de telemetria.
+
+    Ruta de referencia: https://www.mysql.com/
+    <br>
+
+12. Swagger / OpenAPI (SpringDoc): Herramienta que genera la documentacion interactiva de los endpoints del RESTful API y permite probarlos desde el navegador.
+
+    Ruta de referencia: https://springdoc.org/
+    <br>
+
+13. Git: Herramienta de control de versiones que permite registrar y gestionar los cambios del codigo fuente. Los integrantes del equipo la utilizan desde la terminal de sus equipos locales siguiendo el modelo GitFlow.
+
+    Ruta de referencia: https://git-scm.com/
+    <br>
+
+Software Documentation and Project Management
+
+1. GitHub: Plataforma en la nube que hospeda los repositorios del proyecto (reporte, Landing Page, Frontend Web Application y Web Services). Permite la colaboracion del equipo mediante ramas, pull requests y la revision de las contribuciones de cada integrante.
+
+   Ruta de referencia: https://github.com/
 
 ### 5.1.2. Source Code Management
 
@@ -2145,7 +2174,7 @@ BoundedContext
 
 ---
 
-##### 5.2.3.8. Team Collaboration Insights during Sprint
+#### 5.2.3.8. Team Collaboration Insights during Sprint
 Durante Sprint 3, los integrantes de Telemtrix trabajaron colaborativamente en la construcción del backend de Motus. Las actividades fueron distribuidas considerando los cinco Bounded Contexts principales del producto y la correspondencia existente con las funcionalidades desarrolladas previamente en la Web Application.
 
 ## 5.3. Validation Interviews
