@@ -2419,6 +2419,8 @@ Al observar indicadores como gasto o rendimiento de combustible, ¿te resulta cl
 </p>
 
 # Conclusiones
+
+## Conclusiones y recomendaciones
 Telemtrix propone una solución enfocada en centralizar la gestión de vehículos, checklists, incidencias, mantenimientos preventivos, kilometraje y consumo de combustible, permitiendo que la información técnica de la flota se encuentre organizada, unificada y sea más fácil de consultar por parte de los encargados y choferes.
 
 El desarrollo del Sprint 1 permitió definir la base funcional y visual del producto mediante investigación con usuarios, historias de usuario, arquitectura de software, diseño UX/UI y el Landing Page, manteniendo coherencia entre las necesidades identificadas en las micro y pequeñas empresas del sector logístico y la solución propuesta.
@@ -2427,7 +2429,24 @@ Asimismo, la definición de la arquitectura basada en bounded contexts y el mode
 
 En el Sprint 2 se desplegó la primera versión del Frontend Web Application y una nueva versión del Landing Page, enlazadas entre sí. Trabajar con un Mock API permitió avanzar en las interfaces sin depender del backend, y aplicar GitFlow, Conventional Commits y despliegue automatizado dio trazabilidad al trabajo del equipo.
 
-En Sprint 3, estas User Stories son retomadas con un alcance técnico diferente. El trabajo se concentra en implementar los servicios backend utilizando Spring Boot (Java 25) y Spring Data JPA, organizando la solución de acuerdo con los Bounded Contexts definidos para Motus: Fleet Management, Inspection Management, Incident Management, Maintenance Management y Vehicle Operations Management.
+En Sprint 3, estas User Stories son retomadas con un alcance técnico diferente. El trabajo se concentra en implementar los servicios backend utilizando Spring Boot (Java 26) y Spring Data JPA, organizando la solución de acuerdo con los Bounded Contexts definidos para Motus: Fleet Management, Inspection Management, Incident Management, Maintenance Management y Vehicle Operations Management.
+
+En Sprint 4 se reconstruyo el RESTful API de Motus aplicando Domain-Driven Design, arquitectura en capas y CQRS, incorporando autenticacion con JWT, autorizacion por roles (conductor y jefe de flota) y reglas de negocio en el dominio, como la validacion de transiciones de estado en las ordenes de mantenimiento y su efecto sobre el estado del vehiculo. Asimismo, la Web Application paso a consumir el API real en lugar del Mock API, permitiendo validar el flujo completo de la solucion: registro de vehiculos, inspecciones, reporte y atencion de incidencias, mantenimiento y telemetria.
+
+
+**Recomendaciones (Roadmap):**
+
+1. Implementar alertas automaticas de mantenimiento preventivo segun el kilometraje acumulado y el tiempo de operacion de cada vehiculo, funcionalidad central de la Hypothesis 2 que aun no forma parte del producto.
+2. Incorporar la carga de evidencia fotografica en las inspecciones y en el reporte de incidencias, tal como se plantea en la Hypothesis 1.
+3. Actualizar automaticamente el odometro del vehiculo a partir de las lecturas de telemetria y agregar el registro de consumo de combustible para detectar anomalias de rendimiento.
+4. Convertir los eventos que hoy solo se registran internamente (combustible bajo, temperatura elevada, incidencias de severidad alta e inspecciones con fallas) en notificaciones visibles para el jefe de flota.
+5. Desarrollar el modulo de suscripcion y facturacion por vehiculo, necesario para sostener el modelo de negocio planteado.
+6. Evaluar una version instalable (PWA) con soporte sin conexion para que los conductores puedan completar inspecciones en zonas con baja conectividad.
+7. Medir los criterios de exito definidos en el proceso Lean UX (cumplimiento de checklists superior al 85%, reduccion de inactividad no planificada y renovacion de suscripciones) con usuarios reales una vez desplegada la version final.
+
+## Video About-the-Team
+
+<!-- Pendiente: resumen del video, pauta de secuencias (hh:mm:ss de cada seccion), captura representativa, URL en Microsoft Stream y URL en YouTube. -->
 
 
 
