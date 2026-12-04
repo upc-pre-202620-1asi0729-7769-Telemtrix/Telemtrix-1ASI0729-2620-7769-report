@@ -1982,7 +1982,7 @@ Durante el Sprint 2, los integrantes del equipo participaron en la implementaci�
 ### 5.2.3. Sprint 3
 Durante la planificación de Sprint 3, Telemtrix estableció como objetivo implementar la capa backend real de Motus, reemplazando progresivamente los servicios simulados utilizados durante Sprint 2 por APIs REST desarrolladas con Spring Boot y persistencia mediante Spring Data JPA.
 
-### 5.2.3.1. Sprint Planning 3
+#### 5.2.3.1. Sprint Planning 3
 
 Durante la planificación de Sprint 3, Telemtrix estableció como objetivo implementar la capa backend real de Motus, reemplazando progresivamente los servicios simulados utilizados durante Sprint 2 por APIs REST desarrolladas con Spring Boot y persistencia mediante Spring Data JPA.
 
@@ -2006,7 +2006,7 @@ La implementación se organizó de acuerdo con los cinco Bounded Contexts princi
 | **Sprint 3 Velocity** | 24 Story Points |
 | **Sum of Story Points** | **117 Story Points** |
 
-### 5.2.3.2. Aspect Leaders and Collaborators
+#### 5.2.3.2. Aspect Leaders and Collaborators
 
 Durante Sprint 3, las responsabilidades del equipo se organizaron considerando los cinco Bounded Contexts principales del backend de Motus. Cada integrante mantuvo responsabilidad principal sobre un contexto funcional, mientras que el equipo colaboró en actividades transversales relacionadas con arquitectura, persistencia, integración y documentación.
 
@@ -2021,7 +2021,7 @@ La distribución permitió mantener correspondencia con los módulos desarrollad
 
 ---
 
-### **5.2.1.3. Sprint Backlog 3**
+#### 5.2.3.3. Sprint Backlog 3
 
 Sprint Backlog 3 reúne las User Stories seleccionadas para implementar el backend de los principales Bounded Contexts de Motus.
 
@@ -2073,7 +2073,7 @@ Durante Sprint 3 las historias son retomadas para implementar la infraestructura
 
 ---
 
-### **5.2.3.4. Development Evidence for Sprint Review**
+#### 5.2.3.4. Development Evidence for Sprint Review
 
 Esta sección presenta las evidencias de desarrollo correspondientes a Sprint 3. Durante esta iteración, los cambios se concentraron principalmente en la construcción del backend de Motus y en la implementación de los servicios correspondientes a los cinco Bounded Contexts principales del producto.
 
@@ -2110,7 +2110,7 @@ La solución backend fue organizada manteniendo separación de responsabilidades
 
 ---
 
-### **5.2.3.5. Execution Evidence for Sprint Review**
+#### 5.2.3.5. Execution Evidence for Sprint Review
 
 Como evidencia de ejecución de Sprint 3 se presenta el backend de Motus.
 
@@ -2122,7 +2122,7 @@ Durante esta iteración se implementaron servicios correspondientes a Fleet Mana
 
 ---
 
-### **5.2.3.6. Services Documentation Evidence for Sprint Review**
+#### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
 Web Application
 → HTTP Request
@@ -2141,12 +2141,12 @@ BoundedContext
 
 ---
 
-### 5.2.3.7. Software Deployment Evidence for Sprint Review
+#### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
 ---
 
-### 5.2.3.8. Team Collaboration Insights during Sprint
-Durante Sprint 3, los integrantes de TeamTrack trabajaron colaborativamente en la construcción del backend de Motus. Las actividades fueron distribuidas considerando los cinco Bounded Contexts principales del producto y la correspondencia existente con las funcionalidades desarrolladas previamente en la Web Application.
+##### 5.2.3.8. Team Collaboration Insights during Sprint
+Durante Sprint 3, los integrantes de Telemtrix trabajaron colaborativamente en la construcción del backend de Motus. Las actividades fueron distribuidas considerando los cinco Bounded Contexts principales del producto y la correspondencia existente con las funcionalidades desarrolladas previamente en la Web Application.
 
 ## 5.3. Validation Interviews
 ### 5.3.1. Diseño de Entrevistas
