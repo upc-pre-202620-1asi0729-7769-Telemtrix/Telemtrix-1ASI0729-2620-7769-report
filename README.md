@@ -30,7 +30,7 @@
 
 | Versión | Fecha      | Autor               | Descripción de modificación                                     |
 |---------|------------|----------------------|-----------------------------------------------------------------|
-| 1.0.1     | 08/09/2026 | Santiago Israel Echevarria Lizana        | Desarrollo los user persona, diagrama de clases, diagrama de base datos, wireframes, mockups, landing page. |                  
+| 1.0.1     | 08/09/2026 | Santiago Israel Echevarria Lizana        | Desarrollo los user persona, diagrama de clases, diagrama de base datos, wireframes, mockups, landing page. |
 | 1.0.2     | 10/09/2026 | Alison Ariana Segura Guerra | Desarrollo del Capítulo 3|
 | 1.0.3     | 10/09/2026 | Patricia Valeria Mejia Poma | Definio historias de usuario, además se elaboró un mapa de impacto para relacionar los objetivos del negocio con los usuarios y las funcionalidades del sistema. |
 | 1.0.4     | 10/09/2026 | Valeria Milagros Ysidro Llashag | Desarrollo el User Task Matrix, los User Journey Maps, los Style Guidelines, la Information Architecture y los Landing Page Wireframes y Mock-ups.   |
@@ -41,16 +41,22 @@
 | 1.1.3     | 09/10/2026 | Alejandro Franklin Mendoza Vergara | Evidencias con imágenes del Sprint 1 y documentación del Sprint 2 en el Capítulo V. |
 | 1.1.4     | 09/10/2026 | Alison Ariana Segura Guerra | Revisión del informe y elaboración de la presentación de la entrega TB1. |
 | 1.1.5     | 15/11/2026 | Santiago Israel Echevarria Lizana | Desarrollo del informe Sprint 3, Desarrollo del BackEnd Primera versión|
+| 1.1.6     | 02/12/2026 | Santiago Israel Echevarria Lizana | Desarrollo de la segunda versión del Backend de Motus (autenticación JWT por roles, ciclo de vida de las incidencias y telemetría) y del informe Sprint 4: planificación, backlog, evidencias de desarrollo, despliegue y colaboración. |
+| 1.1.7     | 02/12/2026 | Valeria Milagros Ysidro Llashag | Desarrollo del reporte del TB2 y verificación del bounded context vehicleoperations. |
+| 1.1.8     | 02/12/2026 | Patricia Valeria Mejia Poma | Verificación del bounded context fleetmanagement. |
+| 1.1.9     | 02/12/2026 | Alison Ariana Segura Guerra | Verificación del bounded context incidentmanagement. |
+| 1.1.10    | 02/12/2026 | Alejandro Franklin Mendoza Vergara | Verificación del bounded context maintenancemanagement. |
 
 ## Project Report Collaboration Insights
 
 - Url de la Organización: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix
 - Url del Repositorio del reporte: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/Telemtrix-1ASI0729-2620-7769-report 
 - Url del repositorio del Landing Page: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/telemtrix-landing-page
-- Url del repositorio del Frontend Web Application: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/Telemtrix-FrontEnd
+- Url del repositorio del Frontend Web Application: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/Telemtrix-FrontEnd-2.0
 - Url del Landing Page desplegado: https://upc-pre-202620-1asi0729-7769-telemtrix.github.io/telemtrix-landing-page/
 - Url del Frontend Web Application desplegado: https://upc-pre-202620-1asi0729-7769-telemtrix.github.io/Telemtrix-FrontEnd/
-- Url del Backend: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/Telemtrix-1ASI0729-2620-7769-backend
+- Url del Backend: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/telemtrix-backend--2.0
+
 El informe se elabora de forma colaborativa en el repositorio del reporte, aplicando GitFlow y Conventional Commits. La siguiente imagen muestra la participación de los integrantes en dicho repositorio.
 
 ![Reporte](images/reporte/participacion.jpeg)
@@ -148,14 +154,14 @@ El informe se elabora de forma colaborativa en el repositorio del reporte, aplic
 
 
 ## Student Outcome 
-
+ 
 El curso contribuye al cumplimiento del Student Outcome ABET: ABET – EAC - Student Outcome 3. 
 En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3. 
  
-| Criterio Específico | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | Conclusiones | 
-|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------| 
-| Comunica oralmente con efectividad a diferentes rangos de audiencia. | **Santiago Israel Echevarria Lizana**<br></br>AV1: Expliqué oralmente ante mis compañeros los User Personas, Wireframes y Mockups que elaboré. Justifiqué las decisiones de diseño y respondí las consultas del equipo para que todos entendieran la propuesta visual y funcional del proyecto.<br></br>TB1: Presenté al equipo la primera versión de la aplicación web de Motus, explicando cómo ejecutarla y cómo está organizada por bounded contexts, para que mis compañeros pudieran revisarla y documentarla.<br><br>**Ysidro Llashag, Valeria Milagros**<br></br>AV1: Realicé una entrevista a un representante del segmento objetivo para conocer sus necesidades y problemas relacionados con la gestión y mantenimiento de vehículos. Asimismo, comuniqué al equipo los principales hallazgos obtenidos y expliqué cómo estos aportaron al User Journey Mapping y a las decisiones de diseño de la propuesta.<br></br>TB1: Expliqué al equipo los cambios de la nueva versión del Landing Page (traducción, validación del formulario y términos y condiciones) y coordiné con mis compañeros el enlace entre el Landing Page y la aplicación web desplegada.<br><br>**Alejandro Franklin, Mendoza Vergara**<br></br>AV1: Me comuniqué con mis compañeros para entender cada herramienta que usaremos para el trabajo de la aplicación web, además de cómo aportará en solucionar la problemática.<br></br>TB1: Coordiné con mis compañeros qué evidencias del Sprint 1 y del Sprint 2 debían incorporarse al capítulo V y les expliqué cómo quedó organizada la documentación de cada Sprint.<br><br>**Mejia Poma, Patricia Valeria**<br></br>AV1: Expliqué al equipo las historias de usuario, el impact mapping y el product backlog que elaboré, para acordar la prioridad de las funcionalidades del producto.<br></br>TB1: Comuniqué las decisiones arquitectónicas para la configuración base de la aplicación Angular y Angular Material, explicando al equipo el flujo de GitFlow y el uso del Mock API.<br><br>**Segura Guerra, Alison Ariana**<br></br>AV1: Realicé una entrevista al propietario de una empresa de transporte de carga ligera para conocer cómo gestiona el mantenimiento de su flota, y compartí con el equipo los hallazgos obtenidos.<br></br>TB1: Coordiné con el equipo el contenido de la presentación de la entrega TB1, acordando qué artefactos y avances del Sprint 2 debía exponer cada integrante.<br><br>**Santiago Israel Echevarria Lizana**<br></br>AV2: Expliqué oralmente al equipo el diseño e implementación del backend de Motus, detallando la arquitectura por bounded contexts, los endpoints principales de la API REST y el modelo de datos. | Este informe permitió al equipo desarrollar habilidades de comunicación oral mediante reuniones constantes, exposiciones de avances y discusiones técnicas. Se concluyó que la comunicación efectiva entre los integrantes fue fundamental para coordinar tareas, resolver dudas y mantener una visión compartida del producto durante el AV1, TB1, AV2. |
-| Comunica por escrito con efectividad a diferentes rangos de audiencia. | **Santiago Israel Echevarria Lizana**<br></br>AV1: Elaboré los User Personas, Wireframes y Mockups del proyecto. Dejé la estructura, los flujos y la propuesta visual para que mis compañeros pudieran revisarlos y usarlos como base en el desarrollo.<br></br>TB1: Desarrollé las vistas de la aplicación web de Motus y redacté los textos de la interfaz en inglés y en español mediante los archivos de internacionalización.<br><br>**Ysidro Llashag, Valeria Milagros**<br></br>AV1: Documenté los Style Guidelines y la Information Architecture de Motus, definiendo lineamientos visuales, organización, etiquetado, navegación y elementos SEO. Además, elaboré los Wireframes y Mock-ups del Landing Page, documentando la propuesta visual y la estructura de la información para facilitar su comprensión y posterior implementación por parte del equipo.<br></br>TB1: Redacté los textos del Landing Page en inglés y en español y la página de términos y condiciones, documenté mis cambios con Conventional Commits y pull requests, y actualicé en el informe la carátula, el registro de versiones y la documentación del Landing Page en el Sprint 2.<br><br>**Alejandro Franklin, Mendoza Vergara**<br></br>AV1: Para este AV1 realice el software configuration managemente que conllevan parte como el code management y el deployment configuration, para que se sepa que usamos en el proyecto.<br></br>TB1: Documenté en el capítulo V las evidencias del Sprint 1 con capturas y la sección del Sprint 2: planificación, backlog, commits, despliegue y colaboración del equipo.<br><br>**Mejia Poma, Patricia Valeria**<br></br>AV1: Redacté las historias de usuario con criterios de aceptación en formato Gherkin, el impact mapping y el product backlog, además de los artefactos de needfinding del capítulo II.<br></br>TB1: Redacté y estructuré los mensajes de los Conventional Commits para el repositorio Frontend, así como también colaboré en la redacción detallada del reporte para el Sprint 2 de la entrega TB1.<br><br>**Segura Guerra, Alison Ariana**<br></br>AV1: Registré en el informe la entrevista que realicé, con su resumen, y colaboré en la redacción del capítulo III.<br></br>TB1: Revisé la redacción del informe y elaboré la presentación de la entrega TB1, resumiendo los avances del Sprint 2.<br><br>**Santiago Israel Echevarria Lizana**<br></br>AV2: Documenté el diseño y la implementación del backend de Motus: la arquitectura por bounded contexts, el modelo de datos, la especificación de los endpoints de la API REST. | A lo largo de este proyecto se elaboraron diversos documentos técnicos y de diseño, e informes de sprint. Se concluyó que la comunicación escrita clara y estructurada fue esencial para documentar decisiones, dejar registro de los avances (commits, reportes de Sprint) y permitir que todos los miembros del equipo trabajaran de forma coordinada. |
+| Criterio Específico | Acciones realizadas | Conclusiones | 
+|--------------|--------------|-------------| 
+| Comunica oralmente con efectividad a diferentes rangos de audiencia. | **Santiago Israel Echevarria Lizana**<br></br>AV1: Expliqué oralmente ante mis compañeros los User Personas, Wireframes y Mockups que elaboré. Justifiqué las decisiones de diseño y respondí las consultas del equipo para que todos entendieran la propuesta visual y funcional del proyecto.<br></br>TB1: Presenté al equipo la primera versión de la aplicación web de Motus, explicando cómo ejecutarla y cómo está organizada por bounded contexts, para que mis compañeros pudieran revisarla y documentarla.<br></br>AV2: Expliqué oralmente al equipo el diseño e implementación del backend de Motus, detallando la arquitectura por bounded contexts, los endpoints principales de la API REST y el modelo de datos.<br></br>TB2: Expliqué al equipo la segunda versión del backend de Motus: la seguridad con JWT y roles, el ciclo de vida de las incidencias (el conductor reporta y el jefe de flota las atiende) y la telemetría con registro de lecturas y alertas, indicando cómo probarlos desde Swagger.<br><br>**Ysidro Llashag, Valeria Milagros**<br></br>AV1: Realicé una entrevista a un representante del segmento objetivo para conocer sus necesidades y problemas relacionados con la gestión y mantenimiento de vehículos. Asimismo, comuniqué al equipo los principales hallazgos obtenidos y expliqué cómo estos aportaron al User Journey Mapping y a las decisiones de diseño de la propuesta.<br></br>TB1: Expliqué al equipo los cambios de la nueva versión del Landing Page (traducción, validación del formulario y términos y condiciones) y coordiné con mis compañeros el enlace entre el Landing Page y la aplicación web desplegada.<br></br>TB2: Comuniqué al equipo los resultados de la verificación del bounded context vehicleoperations y coordiné con mis compañeros el contenido y la estructura del reporte del TB2.<br><br>**Mendoza Vergara, Alejandro Franklin**<br></br>AV1: Me comuniqué con mis compañeros para entender cada herramienta que usaremos para el trabajo de la aplicación web, además de cómo aportará en solucionar la problemática.<br></br>TB1: Coordiné con mis compañeros qué evidencias del Sprint 1 y del Sprint 2 debían incorporarse al capítulo V y les expliqué cómo quedó organizada la documentación de cada Sprint.<br></br>TB2: Expliqué al equipo los resultados de mi verificación del bounded context maintenancemanagement y las observaciones que encontré.<br><br>**Mejia Poma, Patricia Valeria**<br></br>AV1: Expliqué al equipo las historias de usuario, el impact mapping y el product backlog que elaboré, para acordar la prioridad de las funcionalidades del producto.<br></br>TB1: Comuniqué las decisiones arquitectónicas para la configuración base de la aplicación Angular y Angular Material, explicando al equipo el flujo de GitFlow y el uso del Mock API.<br></br>TB2: Expuse al equipo los resultados de mi verificación del bounded context fleetmanagement y las observaciones que encontré.<br><br>**Segura Guerra, Alison Ariana**<br></br>AV1: Realicé una entrevista al propietario de una empresa de transporte de carga ligera para conocer cómo gestiona el mantenimiento de su flota, y compartí con el equipo los hallazgos obtenidos.<br></br>TB1: Coordiné con el equipo el contenido de la presentación de la entrega TB1, acordando qué artefactos y avances del Sprint 2 debía exponer cada integrante.<br></br>TB2: Comuniqué al equipo los resultados de mi verificación del bounded context incidentmanagement y las observaciones que encontré. | Este informe permitió al equipo desarrollar habilidades de comunicación oral mediante reuniones constantes, exposiciones de avances y discusiones técnicas. Se concluyó que la comunicación efectiva entre los integrantes fue fundamental para coordinar tareas, resolver dudas y mantener una visión compartida del producto durante el AV1, TB1, AV2 y TB2. En el TB2, además, la comunicación oral permitió repartir la verificación de los bounded contexts entre los integrantes y compartir sus resultados, lo que ayudó a corregir y alinear la segunda versión del backend. |
+| Comunica por escrito con efectividad a diferentes rangos de audiencia. | **Santiago Israel Echevarria Lizana**<br></br>AV1: Elaboré los User Personas, Wireframes y Mockups del proyecto. Dejé la estructura, los flujos y la propuesta visual para que mis compañeros pudieran revisarlos y usarlos como base en el desarrollo.<br></br>TB1: Desarrollé las vistas de la aplicación web de Motus y redacté los textos de la interfaz en inglés y en español mediante los archivos de internacionalización.<br></br>AV2: Documenté el diseño y la implementación del backend de Motus: la arquitectura por bounded contexts, el modelo de datos, la especificación de los endpoints de la API REST.<br></br>TB2: Documenté la segunda versión del backend de Motus en el informe (Sprint 4): sprint planning, backlog por bounded context, decisiones de diseño, documentación de los servicios y despliegue.<br><br>**Ysidro Llashag, Valeria Milagros**<br></br>AV1: Documenté los Style Guidelines y la Information Architecture de Motus, definiendo lineamientos visuales, organización, etiquetado, navegación y elementos SEO. Además, elaboré los Wireframes y Mock-ups del Landing Page, documentando la propuesta visual y la estructura de la información para facilitar su comprensión y posterior implementación por parte del equipo.<br></br>TB1: Redacté los textos del Landing Page en inglés y en español y la página de términos y condiciones, documenté mis cambios con Conventional Commits y pull requests, y actualicé en el informe la carátula, el registro de versiones y la documentación del Landing Page en el Sprint 2.<br></br>TB2: Redacté el reporte del TB2 y documenté los resultados de la verificación del bounded context vehicleoperations.<br><br>**Mendoza Vergara, Alejandro Franklin**<br></br>AV1: Para este AV1 realicé el software configuration management que conlleva parte como el code management y el deployment configuration, para que se sepa qué usamos en el proyecto.<br></br>TB1: Documenté en el capítulo V las evidencias del Sprint 1 con capturas y la sección del Sprint 2: planificación, backlog, commits, despliegue y colaboración del equipo.<br></br>TB2: Documenté por escrito los resultados de la verificación del bounded context maintenancemanagement.<br><br>**Mejia Poma, Patricia Valeria**<br></br>AV1: Redacté las historias de usuario con criterios de aceptación en formato Gherkin, el impact mapping y el product backlog, además de los artefactos de needfinding del capítulo II.<br></br>TB1: Redacté y estructuré los mensajes de los Conventional Commits para el repositorio Frontend, así como también colaboré en la redacción detallada del reporte para el Sprint 2 de la entrega TB1.<br></br>TB2: Documenté por escrito los resultados de la verificación del bounded context fleetmanagement.<br><br>**Segura Guerra, Alison Ariana**<br></br>AV1: Registré en el informe la entrevista que realicé, con su resumen, y colaboré en la redacción del capítulo III.<br></br>TB1: Revisé la redacción del informe y elaboré la presentación de la entrega TB1, resumiendo los avances del Sprint 2.<br></br>TB2: Documenté por escrito los resultados de la verificación del bounded context incidentmanagement. | A lo largo de este proyecto se elaboraron diversos documentos técnicos y de diseño, e informes de sprint. Se concluyó que la comunicación escrita clara y estructurada fue esencial para documentar decisiones, dejar registro de los avances (commits, reportes de Sprint) y permitir que todos los miembros del equipo trabajaran de forma coordinada. En el TB2, el reporte y los registros de verificación dejaron constancia de lo revisado en cada bounded context y de las decisiones de la segunda versión del backend, para que todo el equipo trabajara con la misma información. |
 
 
 # Capítulo I: Introducción
@@ -2276,15 +2282,101 @@ Durante Sprint 3, los integrantes de Telemtrix trabajaron colaborativamente en l
 
 #### 5.2.4.1. Sprint Planning 4
 
+Durante la planificación de Sprint 4, Telemtrix estableció como objetivo integrar la Web Application de Motus con el RESTful API real, reemplazando por completo el Mock API (`json-server`) usado en Sprint 2, y completar los casos de uso que en Sprint 3 quedaron en progreso.
+
+Además de la integración, el Sprint incorporó tres mejoras surgidas de la revisión del producto en ejecución:
+
+1. **Seguridad por roles.** Se agregó el Bounded Context de Identity & Access Management (IAM) con registro de usuarios, inicio de sesión con token JWT y autorización por rol (`DRIVER` y `FLEET_MANAGER`) en cada endpoint.
+2. **Ciclo de vida de las incidencias.** Los conductores reportan incidencias y únicamente el jefe de flota las atiende: les asocia una orden de mantenimiento y las marca como resueltas. Ninguna incidencia cambia de estado de forma automática. El estado (`OPEN`, `IN_MAINTENANCE`, `RESOLVED`) se persiste en el backend.
+3. **Telemetría con uso real.** La pantalla de telemetría dejó de ser solo de consulta: permite registrar lecturas, simularlas cada 5 segundos, mostrar alertas por límites (temperatura del motor, combustible bajo y exceso de velocidad) y convertir una alerta en una incidencia.
+
+| Sprint Planning Background | |
+|---|---|
+| **Sprint #** | 4 |
+| **Location** | Reunión virtual por Google Meet |
+| **Prepared By** | Telemtrix |
+| **Attendees** | Telemtrix Members |
+| **Sprint 3 Review Summary** | En Sprint 3 se construyó la primera versión del backend de Motus con Spring Boot, organizada por Bounded Contexts y con capas Application, Domain, Infrastructure e Interfaces. Quedaron en progreso varias historias de Inspection, Incident, Maintenance y Vehicle Operations, y la Web Application seguía consumiendo el Mock API. |
+| **Sprint 3 Retrospective Summary** | Se identificó la necesidad de mantener consistencia entre los contratos REST y los modelos del frontend, de proteger los endpoints según el rol del usuario y de documentar los servicios con una herramienta que permita probarlos. Se acordó integrar el frontend directamente con el backend y documentar la API con Swagger. |
+| **Sprint 4 Goal** | Integrar la Web Application con el RESTful API de Motus, incorporar autenticación JWT y autorización por roles, implementar el ciclo de vida de las incidencias gestionado por el jefe de flota y dar un uso real a la telemetría. |
+
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
+Durante Sprint 4, las responsabilidades se organizaron por Bounded Context, incluyendo el nuevo contexto de IAM y el contexto transversal Shared & Config, que agrupa la seguridad, el manejo de errores, la internacionalización y la configuración de ambos proyectos (backend y frontend).
+
 
 #### 5.2.4.3. Sprint Backlog 4
+Sprint Backlog 4 reúne el trabajo de integración entre la Web Application y el RESTful API, las historias que quedaron en progreso en Sprint 3 y las historias técnicas incorporadas en este Sprint. Las tareas que no corresponden a una User Story del Product Backlog se identifican como **Historia técnica (HT)**.
 
+### Identity & Access Management
+
+| ID de User Story | Título | ID de tarea | Tarea | Descripción | Asignado | Estado |
+|---|---|---|---|---|---|---|
+| HT-01 | Registro de usuarios | T01 | Implementar registro de usuarios | Registrar conductores (con número de licencia) y jefes de flota (con código de empleado), validando correo único y reglas de contraseña. | Santiago Echevarria | Completado |
+| HT-02 | Inicio de sesión con JWT | T02 | Implementar autenticación con token JWT | Generar el token con el correo, el rol y el identificador del usuario, y validarlo en cada petición. | Santiago Echevarria | Completado |
+| HT-03 | Autorización por roles | T03 | Restringir endpoints según el rol | Aplicar `DRIVER` y `FLEET_MANAGER` en los endpoints del backend y en las rutas del frontend mediante guards. | Santiago Echevarria | Completado |
+| HT-04 | Gestión de usuarios por el jefe de flota | T04 | Crear y listar usuarios desde la aplicación | El jefe de flota puede crear usuarios con rol de conductor o de jefe de flota desde la Web Application. | Santiago Echevarria | Completado |
+
+### Fleet Management
+
+| ID de User Story | Título | ID de tarea | Tarea | Descripción | Asignado | Estado |
+|---|---|---|---|---|---|---|
+| US01 | Registrar vehículo | T05 | Integrar el registro de vehículos con el API | Reemplazar el Mock API por `POST /api/v1/vehicles` con validación de placa y año. | Santiago Echevarria | Completado |
+| US02 | Consultar vehículos de la flota | T06 | Integrar la consulta de vehículos con el API | Listado, detalle, edición, cambio de estado y eliminación consumiendo los endpoints reales. | Santiago Echevarria | Completado |
+
+### Inspection Management
+
+| ID de User Story | Título | ID de tarea | Tarea | Descripción | Asignado | Estado |
+|---|---|---|---|---|---|---|
+| US08 | Iniciar inspección preoperacional | T07 | Integrar el formulario de inspección | Registrar la inspección con su checklist mediante `POST /api/v1/inspections`. | Santiago Echevarria | Completado |
+| US12 | Finalizar inspección preoperacional | T08 | Completar el cierre de inspección | Calcular el resultado (OK / FAIL) según los ítems del checklist y devolverlo al registrar. | Santiago Echevarria | Completado |
+| US13 | Consultar historial de inspecciones | T09 | Integrar el historial de inspecciones | Listado filtrable por vehículo y por inspecciones con fallas. | Santiago Echevarria | Completado |
+| US14 | Consultar detalle de inspección | T10 | Integrar el detalle de inspección | Mostrar ítems, observaciones y resultado en la ficha del vehículo. | Santiago Echevarria | Completado |
+
+### Incident Management
+
+| ID de User Story | Título | ID de tarea | Tarea | Descripción | Asignado | Estado |
+|---|---|---|---|---|---|---|
+| US22 | Registrar resolución de incidencia | T11 | Implementar el estado de la incidencia | Agregar los estados `OPEN`, `IN_MAINTENANCE` y `RESOLVED` y los endpoints `PUT /incidents/{id}/maintenance-order` y `PATCH /incidents/{id}/resolve`, solo para el jefe de flota. | Santiago Echevarria | Completado |
+| US22 | Registrar resolución de incidencia | T12 | Pantalla del jefe de flota para solucionar incidencias | Botones «Dar mantenimiento» (crea y vincula la orden) y «Marcar como resuelta»; el conductor solo reporta y consulta el estado. | Santiago Echevarria | Completado |
+| US23 | Consultar historial de incidencias | T13 | Integrar el historial de incidencias | Pestañas Activas / Resueltas / Todas según el estado real y línea de tiempo en la ficha del vehículo. | Santiago Echevarria | Completado |
+
+### Maintenance Management
+
+| ID de User Story | Título | ID de tarea | Tarea | Descripción | Asignado | Estado |
+|---|---|---|---|---|---|---|
+| US28 | Registrar mantenimiento realizado | T14 | Integrar el tablero de mantenimiento | Tablero PENDING / IN_PROGRESS / COMPLETED con avance de estado mediante `PATCH /maintenance-orders/{id}/status`. | Santiago Echevarria | Completado |
+| US29 | Registrar trabajos de mantenimiento | T15 | Vincular órdenes con incidencias | El formulario de mantenimiento recibe los datos de la incidencia y enlaza la orden creada; el tablero muestra las incidencias por resolver. | Santiago Echevarria | Completado |
+| US27 | Identificar mantenimientos vencidos | T16 | Estado del vehículo según la orden | Al iniciar una orden el vehículo pasa a mantenimiento y al completarla vuelve a disponible. | Matthias Romero | En progreso |
+
+### Vehicle Operations Management
+
+| ID de User Story | Título | ID de tarea | Tarea | Descripción | Asignado | Estado |
+|---|---|---|---|---|---|---|
+| HT-05 | Registrar lecturas de telemetría | T17 | Formulario de registro de lecturas | Registrar velocidad, combustible, temperatura y ubicación para el vehículo elegido, con validación de rangos. | Santiago Echevarria | Completado |
+| HT-06 | Simulador de telemetría | T18 | Implementar el simulador de lecturas | Enviar una lectura verosímil cada 5 segundos y detenerla al cambiar de vehículo o salir de la pantalla. | Santiago Echevarria | Completado |
+| HT-07 | Alertas de telemetría | T19 | Implementar alertas por límites | Alertar por motor sobre 105 °C, combustible bajo 15 % y velocidad sobre 100 km/h, con acceso directo a reportar una incidencia. | Santiago Echevarria | Completado |
+| US35 | Consultar historial de kilometraje | T20 | Historial de lecturas paginado | Consulta paginada de lecturas por vehículo y última lectura. | Santiago Echevarria | En progreso |
+
+### Shared & Configuration
+
+| ID de User Story | Título | ID de tarea | Tarea | Descripción | Asignado | Estado |
+|---|---|---|---|---|---|---|
+| HT-08 | Integración Frontend – Backend | T21 | Reemplazar el Mock API por el RESTful API | Configurar el cliente HTTP, el interceptor del token JWT, el manejo de errores Problem Details (RFC 9457) y el proxy de desarrollo. | Santiago Echevarria | Completado |
+| HT-09 | Internacionalización | T22 | Mantener español e inglés | Textos de la interfaz y mensajes de error del backend disponibles en ambos idiomas. | Santiago Echevarria | Completado |
+| HT-10 | Documentación de servicios | T23 | Documentar la API con Swagger UI | Documentar endpoints, roles y respuestas con SpringDoc OpenAPI y mantener el archivo `motus.http`. | Santiago Echevarria | Completado |
+| HT-11 | Despliegue del backend | T24 | Preparar el despliegue del backend | Crear el Dockerfile y definir las variables de entorno para desplegar en Render con una base MySQL externa. | Santiago Echevarria | En progreso |
 
 #### 5.2.4.4. Development Evidence for Sprint Review
+Esta sección presenta las evidencias de desarrollo de Sprint 4. El trabajo se concentró en tres frentes: el backend (nuevo contexto IAM, seguridad y ciclo de vida de las incidencias), el frontend (integración con el API, vistas por rol, telemetría y diseño) y la documentación de los servicios.
+**Decisiones de diseño relevantes:**
 
+- **Persistencia compatible con datos existentes.** Las columnas `status` y `maintenance_order_id` de la tabla `incidents` aceptan valores nulos; un registro sin estado se interpreta como `OPEN`, por lo que las bases ya creadas siguen funcionando.
+- **Resolución explícita.** El agregado `Incident` solo cambia de estado mediante los comandos `AssignMaintenanceOrderToIncidentCommand` y `ResolveIncidentCommand`, disponibles únicamente para el jefe de flota. Una incidencia resuelta no puede volver a enviarse a mantenimiento (error 409).
+- **Vinculación en dos pasos.** El frontend crea la orden de mantenimiento y luego la vincula a la incidencia, evitando dependencias directas entre los Bounded Contexts de incidencias y mantenimiento.
+- **Seguridad.** Los endpoints se protegen con `@PreAuthorize` por rol y el token se envía en el encabezado `Authorization: Bearer`.
+- **Frontend.** Angular 22 con componentes standalone, signals y plantillas con `@if` / `@for`, Angular Material y `@ngx-translate/core` para español e inglés.
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
@@ -2550,8 +2642,8 @@ No estan incluidas en esta version de la evaluacion las siguientes tareas:
 ## 5.4. Video About-the-Product.
 
 <p align="center">
-  <a href="https://youtu.be/c4vz6s9-QoQ">
-    https://youtu.be/c4vz6s9-QoQ
+  <a href="https://youtu.be/nQ7XtXZzuYk">
+    https://youtu.be/nQ7XtXZzuYk
   </a>
 </p>
 
