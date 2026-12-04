@@ -1643,7 +1643,8 @@ Repositorio de GitHub:
 - Enlace para acceder al repositorio de la landing Page: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/telemtrix-landing-page
 - Enlace para acceder al repositorio del Frontend Web Application: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/Telemtrix-FrontEnd
 - Enlace para acceder al repositorio del reporte: https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/Telemtrix-1ASI0729-2620-7769-report 
-
+- Enlace para acceder al repositorio de los Web Services (Sprint 4): https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/telemtrix-backend--2.0
+- Enlace para acceder al repositorio del Frontend Web Application (Sprint 4): https://github.com/upc-pre-202620-1asi0729-7769-Telemtrix/Telemtrix-FrontEnd-2.0
 Flujo de trabajo GitFlow
 
 El flujo de trabajo a ser implementado para el desarrollo del proyecto se basará en el modelo propuesto por Vincent Driessen en "A successful Git branching model".
