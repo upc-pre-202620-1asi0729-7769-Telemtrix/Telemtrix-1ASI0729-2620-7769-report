@@ -2272,6 +2272,101 @@ En este sprint se configuro la seguridad con JWT para proteger los endpoints; si
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 Durante Sprint 3, los integrantes de Telemtrix trabajaron colaborativamente en la construcción del backend de Motus. Las actividades fueron distribuidas considerando los cinco Bounded Contexts principales del producto y la correspondencia existente con las funcionalidades desarrolladas previamente en la Web Application.
 
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Sprint Planning 4
+
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+
+#### 5.2.4.3. Sprint Backlog 4
+
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En Sprint 4 se reconstruyo el RESTful API de Motus con Spring Boot, aplicando Domain-Driven Design, arquitectura en capas y CQRS, y se incorporo la autenticacion con JWT y la autorizacion por roles (`DRIVER` y `FLEET_MANAGER`). Los servicios estan documentados con SpringDoc OpenAPI (Swagger UI), disponible en `/swagger-ui/index.html`.
+
+Todos los endpoints, salvo el registro de usuarios y el inicio de sesion, requieren el encabezado `Authorization: Bearer <token>`. Los errores se devuelven con el formato estandar Problem Details (RFC 9457) y los mensajes se encuentran disponibles en ingles y espanol.
+
+**Endpoints implementados en Sprint 4:**
+
+| Bounded Context | Verbo | Endpoint | Descripcion | Parametros / Body | Rol | Respuesta |
+|---|---|---|---|---|---|---|
+| IAM | POST | `/api/v1/users` | Registra un usuario | Body: `email`, `password`, `name`, `role`, `licenseNumber` o `employeeCode` | Publico | 201 Created / 409 correo repetido |
+| IAM | POST | `/api/v1/tokens` | Inicia sesion y genera el token JWT | Body: `email`, `password` | Publico | 200 OK con el usuario y el `token` |
+| IAM | GET | `/api/v1/users` | Lista los usuarios | - | FLEET_MANAGER | 200 OK |
+| IAM | GET | `/api/v1/users/{id}` | Obtiene un usuario por id | Path: `id` | FLEET_MANAGER o el propio usuario | 200 OK / 404 |
+| IAM | GET | `/api/v1/users/by-email` | Obtiene un usuario por correo | Query: `email` | FLEET_MANAGER o el propio usuario | 200 OK / 404 |
+| Fleet Management | POST | `/api/v1/vehicles` | Registra un vehiculo | Body: `plate`, `brand`, `model`, `year`, `odometer`, `status` | FLEET_MANAGER | 201 Created / 409 placa repetida |
+| Fleet Management | GET | `/api/v1/vehicles` | Lista los vehiculos | Query opcional: `status` | Ambos | 200 OK |
+| Fleet Management | GET | `/api/v1/vehicles/{id}` | Obtiene un vehiculo | Path: `id` | Ambos | 200 OK / 404 |
+| Fleet Management | PUT | `/api/v1/vehicles/{id}` | Actualiza un vehiculo (el odometro no puede disminuir) | Path: `id`; Body: `plate`, `brand`, `model`, `year`, `odometer` | FLEET_MANAGER | 200 OK / 400 / 404 |
+| Fleet Management | PATCH | `/api/v1/vehicles/{id}/status` | Cambia el estado del vehiculo | Path: `id`; Body: `status` | FLEET_MANAGER | 200 OK / 409 |
+| Fleet Management | DELETE | `/api/v1/vehicles/{id}` | Elimina un vehiculo | Path: `id` | FLEET_MANAGER | 204 / 404 |
+| Inspection Management | POST | `/api/v1/inspections` | Registra una inspeccion con su checklist | Body: `vehicleId`, `date`, `items` (`name`, `status`), `observations`, `inspectorId` | Ambos | 201 Created / 400 |
+| Inspection Management | GET | `/api/v1/inspections` | Lista las inspecciones | Query opcional: `vehicleId` | Ambos | 200 OK |
+| Inspection Management | GET | `/api/v1/inspections/{id}` | Obtiene una inspeccion | Path: `id` | Ambos | 200 OK / 404 |
+| Incident Management | POST | `/api/v1/incidents` | Reporta una incidencia | Body: `vehicleId`, `description`, `severity`, `date`, `driverId` | Ambos | 201 Created / 404 vehiculo inexistente |
+| Incident Management | GET | `/api/v1/incidents` | Lista las incidencias | Query opcional: `vehicleId`, `severity`, `status` | Ambos | 200 OK |
+| Incident Management | GET | `/api/v1/incidents/{id}` | Obtiene una incidencia | Path: `id` | Ambos | 200 OK / 404 |
+| Incident Management | PUT | `/api/v1/incidents/{id}/maintenance-order` | Asocia una orden de mantenimiento (estado `IN_MAINTENANCE`) | Path: `id`; Body: `maintenanceOrderId` | FLEET_MANAGER | 200 OK / 409 si esta resuelta |
+| Incident Management | PATCH | `/api/v1/incidents/{id}/resolve` | Marca la incidencia como resuelta | Path: `id` | FLEET_MANAGER | 200 OK / 409 si ya esta resuelta |
+| Incident Management | DELETE | `/api/v1/incidents/{id}` | Elimina una incidencia | Path: `id` | FLEET_MANAGER | 204 / 404 |
+| Maintenance Management | POST | `/api/v1/maintenance-orders` | Programa una orden de mantenimiento (estado inicial `PENDING`) | Body: `vehicleId`, `type`, `description`, `scheduledDate`, `cost` | FLEET_MANAGER | 201 Created / 404 |
+| Maintenance Management | GET | `/api/v1/maintenance-orders` | Lista las ordenes | Query opcional: `status` | Ambos | 200 OK |
+| Maintenance Management | GET | `/api/v1/maintenance-orders/{id}` | Obtiene una orden | Path: `id` | Ambos | 200 OK / 404 |
+| Maintenance Management | PATCH | `/api/v1/maintenance-orders/{id}/status` | Avanza el estado (`PENDING` -> `IN_PROGRESS` -> `COMPLETED`) y actualiza el estado del vehiculo | Path: `id`; Body: `status` | FLEET_MANAGER | 200 OK / 409 transicion invalida |
+| Vehicle Operations | POST | `/api/v1/telemetry` | Registra una lectura de telemetria | Body: `vehicleId`, `timestamp`, `latitude`, `longitude`, `speed`, `fuelLevel`, `engineTemperature` | Ambos | 201 Created / 400 fuera de rango |
+| Vehicle Operations | GET | `/api/v1/telemetry/vehicle/{vehicleId}` | Historial de telemetria de un vehiculo (paginado) | Path: `vehicleId`; Query: `page`, `size` | Ambos | 200 OK |
+| Vehicle Operations | GET | `/api/v1/telemetry/vehicle/{vehicleId}/latest` | Ultima lectura de un vehiculo | Path: `vehicleId` | Ambos | 200 OK / 404 |
+
+**Ejemplo de peticion (inicio de sesion):**
+
+```json
+{
+  "email": "jefe@motus.com",
+  "password": "123456"
+}
+```
+
+**Ejemplo de respuesta:**
+
+```json
+{
+  "id": 2,
+  "email": "jefe@motus.com",
+  "name": "Maria Torres",
+  "role": "FLEET_MANAGER",
+  "licenseNumber": null,
+  "employeeCode": "EMP-001",
+  "token": "eyJhbGciOiJIUzI1NiJ9..."
+}
+```
+
+**Evidencia de la documentacion en Swagger UI:**
+
+![Swagger - Vista general](images/chapter05/sprint4-swagger-general.png)
+
+![Swagger - Vista general 2](images/chapter05/sprint4-swagger-general-2.png)
+
+![Swagger - Inicio de sesion](images/chapter05/sprint4-swagger-login.png)
+
+![Swagger - Listado de vehiculos](images/chapter05/sprint4-swagger-vehicles.png)
+
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+
 ## 5.3. Validation Interviews
 ### 5.3.1. Diseño de Entrevistas
 Con el objetivo de validar la propuesta de solución de Motus, se elaboró una guía de entrevistas enfocada en los principales módulos de la Web Application. Las preguntas fueron diseñadas para identificar posibles problemas relacionados con comprensión de la información, consistencia visual, prevención de errores, eficiencia de uso, claridad de los estados del sistema y facilidad de aprendizaje.
